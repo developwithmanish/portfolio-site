@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="border-t border-zinc-800 py-8 text-center text-zinc-500 text-sm">
 
       <p>
-        © 2026 developwithmanish. Built with React & Tailwind CSS.
+       © 2026 HiiManish. All Rights Reserved.
       </p>
 
     </footer>
