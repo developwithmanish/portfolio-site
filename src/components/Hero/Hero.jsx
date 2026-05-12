@@ -1,3 +1,4 @@
+import JobApply from "../JobApply/JobApply";
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import profileImage from "../../assets/images/profile.png";
@@ -10,13 +11,13 @@ export default function Hero() {
       transition={{ duration: 0.8 }}
       className="min-h-[80vh] flex items-center"
     >
-
+      
       <div className="grid md:grid-cols-2 gap-12 items-center w-full">
 
         {/* LEFT SIDE */}
 
         <div>
-
+        <JobApply />
           <p className="text-zinc-400 mb-4 tracking-widest">
             FULL-STACK DEVELOPER
           </p>
@@ -54,7 +55,7 @@ export default function Hero() {
             </a>
 
           </div>
-
+          
           {/* SOCIAL ICONS */}
 
           <div className="flex gap-5 mt-10 text-2xl text-zinc-400">

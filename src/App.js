@@ -16,7 +16,7 @@ export default function App() {
         <div className="max-w-5xl mx-auto space-y-32">
 
           <Hero />
-          <JobApply />
+          
           <Skills />
 
           <Projects />
