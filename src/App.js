@@ -1,4 +1,5 @@
 import Navbar from "./components/Navbar/Navbar";
+import JobApply from "./components/JobApply/JobApply";
 import Contact from "./components/Contact/Contact";
 import Hero from "./components/Hero/Hero";
 import Skills from "./components/Skills/Skills";
@@ -15,7 +16,7 @@ export default function App() {
         <div className="max-w-5xl mx-auto space-y-32">
 
           <Hero />
-
+          <JobApply />
           <Skills />
 
           <Projects />
