@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from "./components/Navbar/Navbar";
 import JobApply from "./components/JobApply/JobApply";
 import Contact from "./components/Contact/Contact";
@@ -26,6 +27,7 @@ export default function App() {
         </div>
 
       </main>
+      <Analytics />
     </>
   );
 }
